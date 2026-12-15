@@ -32,7 +32,6 @@ brew search justintime50/formulas
 | [burn-notice](https://github.com/Justintime50/burn-notice)                   | Returning a machine to it, got let go, or got burned? delete your data with one             | `brew install burn-notice`          |
 | [clienv](https://github.com/Justintime50/clienv)                             | Source your environment variables from env when running cli commands                        | `brew install clienv`               |
 | [cronic](https://github.com/justincase/cronic)                               | Cure for Cron's chronic email problem                                                       | `brew install cronic`               |
-| [deckschrubber](https://github.com/Justintime50/deckschrubber)               | Deckschrubber inspects images of a Docker Registry and removes those older than a given age | `brew install deckschrubber`        |
 | [easypost-cli](https://github.com/Justintime50/easypost-cli)                 | Easypost api on the cli                                                                     | `brew install easypost-cli`         |
 | [muffinscript](https://github.com/Justintime50/muffinscript)                 | Delectable little programming language                                                      | `brew install muffinscript`         |
 | [pip-tree](https://github.com/Justintime50/pip-tree)                         | Get the dependency tree of your python virtual environment via pip                          | `brew install pip-tree`             |
