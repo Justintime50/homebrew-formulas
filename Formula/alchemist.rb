@@ -5,22 +5,22 @@
 class Alchemist < Formula
   desc "Update, backup, and administer your Homebrew or Chocolatey instances"
   homepage "https://github.com/Justintime50/alchemist"
-  version "4.0.0"
+  version "5.0.0"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/Justintime50/alchemist/releases/download/v4.0.0/alchemist_4.0.0_darwin_amd64.tar.gz"
-      sha256 "a60307744a64aa68c4fa5c8984b67564b5574191012e1e478648dd4f88a8d6a2"
+      url "https://github.com/Justintime50/alchemist/releases/download/v5.0.0/alchemist_5.0.0_darwin_amd64.tar.gz"
+      sha256 "cc4f4824700eeb92b9148b44d7dba431fcd2960f4d825434a0773909ec0b2e95"
 
-      def install
+      define_method(:install) do
         bin.install "alchemist"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/Justintime50/alchemist/releases/download/v4.0.0/alchemist_4.0.0_darwin_arm64.tar.gz"
-      sha256 "eff888240f658fdc8619ae92504ed5f1af7d7b519d20ff13e646f5bf735f9320"
+      url "https://github.com/Justintime50/alchemist/releases/download/v5.0.0/alchemist_5.0.0_darwin_arm64.tar.gz"
+      sha256 "3ac2c75de50287e50ef5905c6ae9e6f6a7b50f513b1c39d7e178a1d61d717216"
 
-      def install
+      define_method(:install) do
         bin.install "alchemist"
       end
     end
@@ -28,16 +28,16 @@ class Alchemist < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/Justintime50/alchemist/releases/download/v4.0.0/alchemist_4.0.0_linux_amd64.tar.gz"
-      sha256 "bca136c922531bfd980369bdcebd79d03bd971ce85f9e536cb0b8f0f2778c1e3"
-      def install
+      url "https://github.com/Justintime50/alchemist/releases/download/v5.0.0/alchemist_5.0.0_linux_amd64.tar.gz"
+      sha256 "1366451472b8246cd3c4a14748e240a5dc6c3198d0dbc1e41cc2bc22d1e074c4"
+      define_method(:install) do
         bin.install "alchemist"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/Justintime50/alchemist/releases/download/v4.0.0/alchemist_4.0.0_linux_arm64.tar.gz"
-      sha256 "3243101ab0fe78df569b16e739e7ee1082b66dc7bad0707f8b57b6bc1907b2eb"
-      def install
+      url "https://github.com/Justintime50/alchemist/releases/download/v5.0.0/alchemist_5.0.0_linux_arm64.tar.gz"
+      sha256 "bb7edcac90157e8fbc6f775f12d911e08dd8a4e799f844a101f09f2003e2dc26"
+      define_method(:install) do
         bin.install "alchemist"
       end
     end
