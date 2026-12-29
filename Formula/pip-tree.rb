@@ -7,8 +7,8 @@ class PipTree < Formula
 
   desc "Get the dependency tree of your python virtual environment via pip"
   homepage "https://github.com/Justintime50/pip-tree"
-  url "https://github.com/Justintime50/pip-tree/archive/refs/tags/v5.0.0.tar.gz"
-  sha256 "a722d6f4581156c597b17594a3ef7f79b89ca4e9ef147f65020c74eb261dd207"
+  url "https://github.com/Justintime50/pip-tree/archive/refs/tags/v6.0.0.tar.gz"
+  sha256 "8bb556015e57f5b888442d3b7ff110d343ba73a93ba031fdc3a1788a72257dc6"
   license "MIT"
 
   depends_on "python@3.14"
