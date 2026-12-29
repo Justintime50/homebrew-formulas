@@ -26,18 +26,18 @@ brew search justintime50/formulas
 ```
 
 <!-- project_table_start -->
-| Project                                                                      | Description                                                                                 | Install                             |
-| ---------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------- | ----------------------------------- |
-| [alchemist](https://github.com/Justintime50/alchemist)                       | Update, backup, and administer your Homebrew or Chocolatey instances                        | `brew install alchemist`            |
-| [burn-notice](https://github.com/Justintime50/burn-notice)                   | Returning a machine to it, got let go, or got burned? delete your data with one             | `brew install burn-notice`          |
-| [clienv](https://github.com/Justintime50/clienv)                             | Source your environment variables from env when running cli commands                        | `brew install clienv`               |
-| [cronic](https://github.com/justincase/cronic)                               | Cure for Cron's chronic email problem                                                       | `brew install cronic`               |
-| [easypost-cli](https://github.com/Justintime50/easypost-cli)                 | Easypost api on the cli                                                                     | `brew install easypost-cli`         |
-| [muffinscript](https://github.com/Justintime50/muffinscript)                 | Delectable little programming language                                                      | `brew install muffinscript`         |
-| [pip-tree](https://github.com/Justintime50/pip-tree)                         | Get the dependency tree of your python virtual environment via pip                          | `brew install pip-tree`             |
-| [portgrid](https://github.com/Justintime50/portgrid)                         | Agentic harness for claude or copilot to port code from one project to another              | `brew install portgrid`             |
-| [secure-browser-kiosk](https://github.com/Justintime50/secure-browser-kiosk) | Restart Chrome in incognito mode by prompting the user if                                   | `brew install secure-browser-kiosk` |
-| [vcrpy-bincon](https://github.com/Justintime50/vcrpy-bincon)                 | Convert binary python vcr cassette responses to human-readable strings                      | `brew install vcrpy-bincon`         |
+| Project                                                                      | Description                                                                     | Install                             |
+| ---------------------------------------------------------------------------- | ------------------------------------------------------------------------------- | ----------------------------------- |
+| [alchemist](https://github.com/Justintime50/alchemist)                       | Update, backup, and administer your Homebrew or Chocolatey instances            | `brew install alchemist`            |
+| [burn-notice](https://github.com/Justintime50/burn-notice)                   | Returning a machine to it, got let go, or got burned? delete your data with one | `brew install burn-notice`          |
+| [clienv](https://github.com/Justintime50/clienv)                             | Source your environment variables from env when running cli commands            | `brew install clienv`               |
+| [cronic](https://github.com/justincase/cronic)                               | Cure for Cron's chronic email problem                                           | `brew install cronic`               |
+| [easypost-cli](https://github.com/Justintime50/easypost-cli)                 | Easypost api on the cli                                                         | `brew install easypost-cli`         |
+| [muffinscript](https://github.com/Justintime50/muffinscript)                 | Delectable little programming language                                          | `brew install muffinscript`         |
+| [pip-tree](https://github.com/Justintime50/pip-tree)                         | Get the dependency tree of your python virtual environment via pip              | `brew install pip-tree`             |
+| [portgrid](https://github.com/Justintime50/portgrid)                         | Agentic harness for claude or copilot to port code from one project to another  | `brew install portgrid`             |
+| [secure-browser-kiosk](https://github.com/Justintime50/secure-browser-kiosk) | Restart Chrome in incognito mode by prompting the user if                       | `brew install secure-browser-kiosk` |
+| [vcrpy-bincon](https://github.com/Justintime50/vcrpy-bincon)                 | Convert binary python vcr cassette responses to human-readable strings          | `brew install vcrpy-bincon`         |
 <!-- project_table_end -->
 
 ## Development

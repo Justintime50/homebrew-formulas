@@ -5,8 +5,8 @@
 class Muffinscript < Formula
   desc "Delectable little programming language"
   homepage "https://github.com/Justintime50/muffinscript"
-  url "https://github.com/Justintime50/muffinscript/releases/download/v0.2.0/muffinscript.tar.gz"
-  sha256 "91384c19d3d8dd1103e93022776a7a12614bebae3081150b58dcada2e07e758c"
+  url "https://github.com/Justintime50/muffinscript/releases/download/v0.2.1/muffinscript.tar.gz"
+  sha256 "21b993ca96d185fd7759d02ed3a75f8429d79708f26bfd8d3dccbe69022cfd1d"
   license "MIT"
 
   def install
